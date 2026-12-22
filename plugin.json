@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "capy-skills",
+  "version": "1.0.0",
+  "displayName": "Capy Skills",
+  "description": "A curated bundle of 125 agent skills for engineering, design, animation, writing, and browser automation, packaged as a Capy plugin.",
+  "author": {
+    "name": "Dylan Li",
+    "url": "https://github.com/DylanLIiii"
+  },
+  "homepage": "https://github.com/DylanLIiii/capy-skills",
+  "repository": "https://github.com/DylanLIiii/capy-skills",
+  "license": "MIT AND CC-BY-4.0 AND Apache-2.0",
+  "keywords": [
+    "skills",
+    "capy",
+    "engineering",
+    "design",
+    "animation",
+    "tdd",
+    "code-review",
+    "browser-automation"
+  ],
+  "extensions": {
+    "ai.capy": {
+      "displayName": "Capy Skills",
+      "icon": "icon.svg"
+    }
+  }
+}
