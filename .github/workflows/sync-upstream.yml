@@ -26,6 +26,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install PyYAML
+        continue-on-error: true
         run: python -m pip install --quiet pyyaml
 
       - name: Sync skills from upstream
