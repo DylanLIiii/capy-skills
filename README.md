@@ -18,6 +18,18 @@ https://capy.ai/settings/mcp?github=https://github.com/DylanLIiii/capy-skills
 
 The plugin is a standard Agent Plugins 1.1.0 package: `plugin.json` at the root and one folder per skill under `skills/<name>/SKILL.md`. Capy reads the skills on cloud machines where the plugin is available. Click **Sync** on the plugin page to pull updates after this repository changes.
 
+## Syncing
+
+The [Sync upstream skills](.github/workflows/sync-upstream.yml) workflow runs daily at 03:00 UTC and can be triggered manually from the Actions tab. It clones the six upstream repositories, rebuilds `skills/`, `licenses/`, `plugin.json`, `README.md`, and `THIRD_PARTY_NOTICES.md`, validates every skill, bumps the plugin patch version when something changed, and commits the result to `main`.
+
+To run the same sync locally:
+
+```bash
+python3 scripts/sync.py
+```
+
+Pass `--check` to see whether an update is available without writing files.
+
 ## Sources
 
 | Source | Path | Skills | License |
@@ -29,7 +41,7 @@ The plugin is a standard Agent Plugins 1.1.0 package: `plugin.json` at the root 
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable) | `cursor-plugin/skills/impeccable` | 1 | Apache-2.0 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | `skills/agent-browser` | 1 | Apache-2.0 |
 
-The upstream repositories have moved since the original list: `mattpocock/skills` currently contains 39 skills (not 40), and `emilkowalski/skills` contains 23 (not 21). All skills present in the requested paths are included.
+Counts reflect the current upstream contents at the last sync. The repository is refreshed automatically by the sync workflow.
 
 ## Naming collisions
 
@@ -46,7 +58,7 @@ Four skill names exist in more than one source. Following the Magpie naming conv
 | `unslop` | `unslop` | cursor/plugins · pstack/skills |
 | `unslop` | `unslop-heydamir` | heydamir/unslop |
 
-Cross-references inside the affected skills were updated to the renamed folders. The `agent-browser` skill's `hidden: true` flag was removed so Capy lists it.
+Cross-references inside the affected skills are updated to the renamed folders. The `agent-browser` skill's `hidden: true` flag is removed so Capy lists it.
 
 ## Skills
 
