@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "capy-skills",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "displayName": "Capy Skills",
   "description": "A curated bundle of 125 agent skills for engineering, design, animation, writing, and browser automation, packaged as a Capy plugin.",
   "author": {
