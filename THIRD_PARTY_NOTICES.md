@@ -42,7 +42,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `cursor-plugin/skills/impeccable`
 - Source URL: https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable
-- Commit: `dfc1d237aa85aace4f0a0b5d3dfd14a41626803a`
+- Commit: `db524262c0fb5816e768eb54929d5ff7bcd0b143`
 - License: Apache-2.0
 - Copyright: Copyright (c) Paul Bakaus
 - License text: [`licenses/impeccable-Apache-2.0.txt`](licenses/impeccable-Apache-2.0.txt)
@@ -51,7 +51,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `skills/agent-browser`
 - Source URL: https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser
-- Commit: `335ab46ba904ae5f899f7024edbcd93d2464e705`
+- Commit: `e461e8e92fc8b90d1952259f52b0351045ee6594`
 - License: Apache-2.0
 - Copyright: Copyright (c) Vercel, Inc.
 - License text: [`licenses/agent-browser-Apache-2.0.txt`](licenses/agent-browser-Apache-2.0.txt)
