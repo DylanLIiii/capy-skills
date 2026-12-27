@@ -24,7 +24,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `skills`
 - Source URL: https://github.com/emilkowalski/skills/tree/main/skills
-- Commit: `82d613b20ae1ef6e8c1951232d8f8edabf784f95`
+- Commit: `3ee2f065beba5b627beba0217d79d17b9c2a8423`
 - License: MIT
 - Copyright: Copyright (c) 2026 Emil Kowalski
 - License text: [`licenses/emilkowalski-MIT.txt`](licenses/emilkowalski-MIT.txt)
@@ -33,7 +33,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `skills/unslop`
 - Source URL: https://github.com/heydamir/unslop/tree/main/skills/unslop
-- Commit: `7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd`
+- Commit: `86c7e48a902b3ebab404a79489efdf16ae068773`
 - License: CC-BY-4.0
 - Copyright: Copyright (c) Damir Sokolovsky (@heydamir)
 - License text: [`licenses/heydamir-CC-BY-4.0.txt`](licenses/heydamir-CC-BY-4.0.txt)
@@ -42,7 +42,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `cursor-plugin/skills/impeccable`
 - Source URL: https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable
-- Commit: `db524262c0fb5816e768eb54929d5ff7bcd0b143`
+- Commit: `6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a`
 - License: Apache-2.0
 - Copyright: Copyright (c) Paul Bakaus
 - License text: [`licenses/impeccable-Apache-2.0.txt`](licenses/impeccable-Apache-2.0.txt)

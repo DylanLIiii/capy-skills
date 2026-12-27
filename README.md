@@ -1,6 +1,6 @@
 # Capy Skills
 
-A Capy plugin that bundles **125 agent skills** from six public skill repositories: pstack, Matt Pocock, Emil Kowalski, heydamir/unslop, pbakaus/impeccable, and vercel-labs/agent-browser.
+A Capy plugin that bundles **119 agent skills** from six public skill repositories: pstack, Matt Pocock, Emil Kowalski, heydamir/unslop, pbakaus/impeccable, and vercel-labs/agent-browser.
 
 ## Install in Capy
 
@@ -36,7 +36,7 @@ Pass `--check` to see whether an update is available without writing files.
 | --- | --- | ---: | --- |
 | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills) | `pstack/skills` | 60 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills) | `skills` | 39 | MIT |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills) | `skills` | 23 | MIT |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills) | `skills` | 17 | MIT |
 | [heydamir/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | `skills/unslop` | 1 | CC-BY-4.0 |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable) | `cursor-plugin/skills/impeccable` | 1 | Apache-2.0 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | `skills/agent-browser` | 1 | Apache-2.0 |
@@ -175,33 +175,27 @@ Source: [mattpocock/skills · `skills`](https://github.com/mattpocock/skills/tre
 | `writing-fragments` | Writing, explore: mine raw fragments, no structure yet. |
 | `writing-shape` | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 
-### emilkowalski (23)
+### emilkowalski (17)
 
 Source: [emilkowalski/skills · `skills`](https://github.com/emilkowalski/skills/tree/main/skills)
 
 | Skill | Description |
 | --- | --- |
-| `animate` | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, wha... |
 | `animate-expo` | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate,... |
-| `animation-performance` | Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, a... |
 | `animation-vocabulary` | Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a... |
 | `apple-design` | Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI... |
 | `ask-emil` | Ask which skill or flow fits your situation. A router over the skills in this repo. |
 | `ask-sonner` | Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, upda... |
 | `break-ui` | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts,... |
 | `choreograph` | Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a... |
-| `emil-design-eng` | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make s... |
-| `find-animation-opportunities` | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion wit... |
-| `fix-layout-shift` | Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you cli... |
+| `emil-design-eng` | Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then pi... |
+| `fix-layout-shift` | Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arr... |
 | `gestures` | Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user... |
-| `improve-animations` | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementat... |
-| `interrupt-ui` | Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and... |
+| `improve-animations` | Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations... |
 | `learn-taste` | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. |
 | `mobile-native` | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels... |
 | `pick-ui-library` | Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualizati... |
 | `prototype-emilkowalski` | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live... |
-| `remove-animations` | Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and... |
-| `review-animations` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flaggin... |
 | `ui-research` | Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (st... |
 | `write-swift` | How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-acto... |
 
