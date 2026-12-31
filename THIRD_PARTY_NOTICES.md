@@ -6,7 +6,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `pstack/skills`
 - Source URL: https://github.com/cursor/plugins/tree/main/pstack/skills
-- Commit: `af458a9b16b38f5777f6961c27cd628910380dfa`
+- Commit: `6806285baa693aa11896f68bdb1b9d12d54ff779`
 - License: MIT
 - Copyright: Copyright (c) 2026 Lauren Tan
 - License text: [`licenses/pstack-MIT.txt`](licenses/pstack-MIT.txt)
@@ -51,7 +51,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `skills/agent-browser`
 - Source URL: https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser
-- Commit: `e461e8e92fc8b90d1952259f52b0351045ee6594`
+- Commit: `e8d8cd2531f4b945c2d442b23cdadad7f80d3b80`
 - License: Apache-2.0
 - Copyright: Copyright (c) Vercel, Inc.
 - License text: [`licenses/agent-browser-Apache-2.0.txt`](licenses/agent-browser-Apache-2.0.txt)
