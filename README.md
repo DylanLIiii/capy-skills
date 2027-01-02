@@ -1,6 +1,6 @@
 # Capy Skills
 
-A Capy plugin that bundles **119 agent skills** from six public skill repositories: pstack, Matt Pocock, Emil Kowalski, heydamir/unslop, pbakaus/impeccable, and vercel-labs/agent-browser.
+A Capy plugin that bundles **120 agent skills** from six public skill repositories: pstack, Matt Pocock, Emil Kowalski, heydamir/unslop, pbakaus/impeccable, and vercel-labs/agent-browser.
 
 ## Install in Capy
 
@@ -36,7 +36,7 @@ Pass `--check` to see whether an update is available without writing files.
 | --- | --- | ---: | --- |
 | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills) | `pstack/skills` | 60 | MIT |
 | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills) | `skills` | 39 | MIT |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills) | `skills` | 17 | MIT |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/main/skills) | `skills` | 18 | MIT |
 | [heydamir/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | `skills/unslop` | 1 | CC-BY-4.0 |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable) | `cursor-plugin/skills/impeccable` | 1 | Apache-2.0 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | `skills/agent-browser` | 1 | Apache-2.0 |
@@ -175,7 +175,7 @@ Source: [mattpocock/skills · `skills`](https://github.com/mattpocock/skills/tre
 | `writing-fragments` | Writing, explore: mine raw fragments, no structure yet. |
 | `writing-shape` | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 
-### emilkowalski (17)
+### emilkowalski (18)
 
 Source: [emilkowalski/skills · `skills`](https://github.com/emilkowalski/skills/tree/main/skills)
 
@@ -189,6 +189,7 @@ Source: [emilkowalski/skills · `skills`](https://github.com/emilkowalski/skills
 | `break-ui` | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts,... |
 | `choreograph` | Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a... |
 | `emil-design-eng` | Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then pi... |
+| `find-me-a-prompt` | Look at a project and find which prompts from aiforui.dev/prompts are worth running on it, then run the one you pick. |
 | `fix-layout-shift` | Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arr... |
 | `gestures` | Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user... |
 | `improve-animations` | Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations... |

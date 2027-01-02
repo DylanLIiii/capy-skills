@@ -6,7 +6,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `pstack/skills`
 - Source URL: https://github.com/cursor/plugins/tree/main/pstack/skills
-- Commit: `6806285baa693aa11896f68bdb1b9d12d54ff779`
+- Commit: `a5edb84a705ff364f9892d4489bde657e4a99cfe`
 - License: MIT
 - Copyright: Copyright (c) 2026 Lauren Tan
 - License text: [`licenses/pstack-MIT.txt`](licenses/pstack-MIT.txt)
@@ -24,7 +24,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `skills`
 - Source URL: https://github.com/emilkowalski/skills/tree/main/skills
-- Commit: `3ee2f065beba5b627beba0217d79d17b9c2a8423`
+- Commit: `f5ea3bc7340940483154e298c5c30905bad43b94`
 - License: MIT
 - Copyright: Copyright (c) 2026 Emil Kowalski
 - License text: [`licenses/emilkowalski-MIT.txt`](licenses/emilkowalski-MIT.txt)
@@ -42,7 +42,7 @@ This repository bundles skills from the following upstream projects. Each skill 
 
 - Source path: `cursor-plugin/skills/impeccable`
 - Source URL: https://github.com/pbakaus/impeccable/tree/main/cursor-plugin/skills/impeccable
-- Commit: `9675a0585dc029209807bc9cf8ae61a3a0999ca2`
+- Commit: `a4c486206b5f17c7aab885bc314046352c62877a`
 - License: Apache-2.0
 - Copyright: Copyright (c) Paul Bakaus
 - License text: [`licenses/impeccable-Apache-2.0.txt`](licenses/impeccable-Apache-2.0.txt)
